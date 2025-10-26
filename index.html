@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodKart Login & Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="overlay"></div> <!-- Dark overlay -->
+
+  <div class="container">
+    <div class="card" id="card">
+      <!-- Front (Login) -->
+      <div class="card-face card-front">
+        <h2>Login</h2>
+        <select>
+          <option>User</option>
+          <option>Restaurant Owner</option>
+          <option>Admin</option>
+        </select>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+
+        <div class="options">
+          <label><input type="checkbox"> Remember Me</label>
+          <a href="#">Forgot Password?</a>
+        </div>
+
+        <button>Login</button>
+        <p>Don’t have an account? <a href="#" onclick="flipToSignup()">Sign up</a></p>
+      </div>
+
+      <!-- Back (Signup) -->
+      <div class="card-face card-back">
+        <h2>Sign Up</h2>
+        <select>
+          <option>User</option>
+          <option>Restaurant Owner</option>
+          <option>Admin</option>
+        </select>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button>Sign Up</button>
+        <p>Already have an account? <a href="#" onclick="flipToLogin()">Login</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
